@@ -55,13 +55,7 @@ CREATE DATABASE order_api;
 
 ### 2️⃣ Criar as tabelas
 
-Execute o script localizado em:
-
-```
-database/schema.sql
-```
-
-Conteúdo do script:
+Execute o conteúdo do script:
 
 ```sql
 CREATE TABLE orders (
